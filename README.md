@@ -9,7 +9,7 @@
 - 🎓 Currently studying in Portugal
 - 🌱 Learning: Python & Java
 - 💡 Interested in: Game Development & SaaS
-- 🌍 Based in: Canary Islands, Spain
+- 🌍 Based in: Beja, Portugal
 - 🗣️ Languages: Spanish 🇪🇸 | Portuguese 🇵🇹 | English 🇬🇧 (learning)
 
 ---
